@@ -1,0 +1,8 @@
+IMPORTANT FILE
+
+Name: Harsh Kumar
+Roll No: GIT-17
+
+Git is a distributed version control system.
+It helps developers track and manage changes.
+Deleted files can be restored using Git.
