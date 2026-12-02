@@ -7,3 +7,4 @@ Topic: Version Control System
 
 Git helps developers track changes
 in files and manage project versions.
+Git allows users to identify and restore previous versions.
